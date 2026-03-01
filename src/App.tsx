@@ -15,6 +15,7 @@ import {
   Zap
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import paddleBackground from '../images/paddleBackground.avif';
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -101,7 +102,7 @@ const Hero = () => {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img 
-          src="/images/paddleBackground.avif" 
+          src={paddleBackground}
           alt="Someone playing Padel" 
           className="w-full h-full object-cover opacity-45"
         />
