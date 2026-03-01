@@ -108,7 +108,7 @@ const Hero = () => {
         <div className="absolute inset-0 bg-gradient-to-b from-padel-black/70 via-padel-black/35 to-padel-black/80"></div>
       </div>
 
-      <div className="relative z-10 max-w-5xl mx-auto px-6 text-center">
+      <div className="relative z-10 max-w-5xl mx-auto px-6 text-center flex flex-col items-center">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
@@ -138,16 +138,17 @@ const Hero = () => {
             </a>
           </div>
         </motion.div>
-      </div>
 
-      {/* Scroll Indicator */}
-      <motion.div 
-        animate={{ y: [0, 10, 0] }}
-        transition={{ repeat: Infinity, duration: 2 }}
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 w-6 h-10 border-2 border-white/20 rounded-full flex justify-center pt-2"
-      >
-        <div className="w-1 h-2 bg-padel-green rounded-full"></div>
-      </motion.div>
+        <div className="mt-12 mb-12">
+          <motion.div 
+            animate={{ y: [0, 10, 0] }}
+            transition={{ repeat: Infinity, duration: 2 }}
+            className="w-6 h-10 border-2 border-white/20 rounded-full flex justify-center pt-2"
+          >
+            <div className="w-1 h-2 bg-padel-green rounded-full"></div>
+          </motion.div>
+        </div>
+      </div>
     </section>
   );
 };
