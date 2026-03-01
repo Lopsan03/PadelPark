@@ -101,12 +101,11 @@ const Hero = () => {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img 
-          src="https://images.unsplash.com/photo-1592910129881-892b7b392a88?auto=format&fit=crop&q=80&w=1920" 
+          src="/images/paddleBackground.avif" 
           alt="Someone playing Padel" 
-          className="w-full h-full object-cover opacity-50"
-          referrerPolicy="no-referrer"
+          className="w-full h-full object-cover opacity-45"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-padel-black via-padel-black/20 to-padel-black"></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-padel-black/70 via-padel-black/35 to-padel-black/80"></div>
       </div>
 
       <div className="relative z-10 max-w-5xl mx-auto px-6 text-center">
@@ -178,7 +177,7 @@ const Services = () => {
   ];
 
   return (
-    <section id="servicios" className="py-24 bg-padel-black">
+    <section id="servicios" className="py-24 bg-gradient-to-b from-padel-black to-white/1">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-padel-green font-bold uppercase tracking-widest text-sm mb-4">Nuestros Servicios</h2>
@@ -244,7 +243,7 @@ const Pricing = () => {
   ];
 
   return (
-    <section id="paquetes" className="py-24 bg-padel-black relative overflow-hidden">
+    <section id="paquetes" className="py-24 bg-gradient-to-b from-white/1 to-padel-black relative overflow-hidden">
       {/* Background Glows */}
       <div className="absolute top-1/2 left-0 -translate-y-1/2 w-96 h-96 bg-padel-green/10 blur-[120px] rounded-full"></div>
       <div className="absolute bottom-0 right-0 w-96 h-96 bg-padel-green/5 blur-[120px] rounded-full"></div>
@@ -333,7 +332,7 @@ const Pricing = () => {
 
 const Contact = () => {
   return (
-    <section id="contacto" className="py-24 bg-padel-black">
+    <section id="contacto" className="py-24 bg-gradient-to-b from-padel-black to-padel-green/2">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-padel-green font-bold uppercase tracking-widest text-sm mb-4">Ubicación</h2>
@@ -425,7 +424,7 @@ const Contact = () => {
 
 const Footer = () => {
   return (
-    <footer className="bg-padel-black border-t border-white/10 pt-20 pb-10">
+    <footer className="bg-gradient-to-b from-padel-black to-white/2 border-t border-white/10 pt-20 pb-10">
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           <div className="col-span-1 lg:col-span-1">
@@ -497,7 +496,7 @@ const Footer = () => {
 };
 
 const SectionDivider = () => (
-  <div className="w-full flex justify-center py-8 bg-padel-black">
+  <div className="w-full flex justify-center py-8 bg-gradient-to-b from-transparent to-white/1">
     <div className="w-1/2 h-px bg-gradient-to-r from-transparent via-padel-green/60 to-transparent"></div>
   </div>
 );
